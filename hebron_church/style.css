@@ -79,12 +79,18 @@ ul {
     font-size: clamp(2rem, 5vw, 3.2rem);
     font-weight: 800;
     letter-spacing: -0.02em;
-    margin-bottom: 12px;
+    margin-bottom: 50px;
     line-height: 1.2;
 }
 
 .section-title .highlight {
     color: var(--cyan);
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        margin-bottom: 28px;
+    }
 }
 
 .mx-auto {
